@@ -7,7 +7,7 @@ a grid of the compounds and their R-groups, and saves the series as an MDL **RG 
 ## Quick start
 
 ```powershell
-cd C:\Users\andrea.DESKTOP-26V6UN4\Documents\NEMO_AI\act_cliff\RGfiles\streamlit
+
 streamlit run app.py
 ```
 
