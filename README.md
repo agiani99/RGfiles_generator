@@ -71,9 +71,6 @@ grid but are not written to the file.** The files have no `M  LOG` occurrence ru
 | `rgp_writer.py` | Writes an RG file from a core molecule and its substituents |
 | `rgp_parser.py` | Reads an RG file back (also `python -I rgp_parser.py file.rgf grid.png` to draw it) |
 | `test_pipeline.py` | Smoke test against the real database |
-| `Project.md` | The original specification |
-| `grid.png` | Sample output of `rgp_parser.py` |
-| `.claude/launch.json` | Preview launcher for Claude Code only; not needed to run the app |
 
 ## Tests
 
