@@ -21,7 +21,7 @@ streamlit run app.py
 ## Requirements
 
 - Python 3 with `streamlit` (tested 1.40.1), `rdkit` (tested 2026.09.3) and `pandas`.
-- The ChEMBL 37 SQLite file. Its path is `DEFAULT_DB` in `../prep_updated.py`; change it there if the
+- The [ChEMBL 37 SQLite file](https://chembl.gitbook.io/chembl-interface-documentation/downloads). Its path is `DEFAULT_DB` in `../prep_updated.py`; change it there if the
   file moves. The app opens it read-only.
 - `../prep_updated.py` must stay one folder up. The app imports `find_mcs_scaffold` and `DEFAULT_DB` from it.
 
