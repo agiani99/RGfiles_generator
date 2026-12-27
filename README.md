@@ -91,7 +91,3 @@ pre-check against one series that has a scaffold and one that does not.
 - **Tested on JAK2 only.** The F-assay option and other targets are not tested.
 - The RG file was checked by reading it back with RDKit and `rgp_parser`, not with BIOVIA, Marvin or Pipeline Pilot.
 
-## Related
-
-`../prep_updated.py` builds the bulk series set (`SER_*.zip`) and `../make_rgfiles.py` converts those zips
-into `.rgf` files in `../CHEMBL_RGFILES/`. This app does the same for one chosen target interactively.
