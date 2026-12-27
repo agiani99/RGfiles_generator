@@ -25,7 +25,7 @@ streamlit run app.py
   file moves. The app opens it read-only.
 - `../prep_updated.py` must stay one folder up. The app imports `find_mcs_scaffold` and `DEFAULT_DB` from it.
 
-There is no `requirements.txt`. A `bottleneck` / NumPy 2 warning at start-up is noise from the Anaconda
+There is no `requirements.txt`. NumPy 2 warning at start-up is noise from the Anaconda
 install and does not stop the app.
 
 ## What the pipeline does
