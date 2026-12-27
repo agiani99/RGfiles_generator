@@ -18,6 +18,8 @@ streamlit run app.py
 3. Pick a series (one publication × assay type) and click **Find scaffold and R-groups**.
 4. Look at the scaffold and the grid, then **Download RG file (.rgf)**. A copy is also written to `output/`.
 
+![App_screenshot](https://github.com/agiani99/RGfiles_generator/blob/main/Screenshot.png)
+
 ## Requirements
 
 - Python 3 with `streamlit` (tested 1.40.1), `rdkit` (tested 2026.09.3) and `pandas`.
