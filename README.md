@@ -52,6 +52,7 @@ parallel. For JAK2 (241 series) it takes about 1.5–2 minutes.
 - It is a filter, not a guarantee. The full run can still fail on a ✓ series, and a ✗ can occasionally hide a
   scaffold that only the whole set shows (tick *Show all series* to try those).
 - Results live in the browser session only; a new target or a changed minimum size means scanning again.
+- if you don't want to run onl one target but all CHEMBL DB use command line script "prepresumable.py". CLI is self exaplnatory for filtering.
 
 ## The RG file
 
