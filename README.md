@@ -3,6 +3,7 @@
 A Streamlit app that takes a protein target, finds congeneric series in a local ChEMBL 37 SQLite
 database, extracts the maximum common substructure (MCS) scaffold of a series, shows the scaffold with
 a grid of the compounds and their R-groups, and saves the series as an MDL **RG file** (`.rgf`).
+if you want rgf files from ChEMBL37 see them [here:](https://zenodo.org/records/25826346) 
 
 ## Quick start
 
