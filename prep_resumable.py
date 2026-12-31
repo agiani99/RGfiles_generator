@@ -8,6 +8,9 @@ Same series definition as prep_updated.py (publication x target x assay type) bu
   * series larger than --max-series-size (default 300 compounds) are skipped, and
     --max-accepted N stops the run once N series have RG files;
   * series are processed in parallel (--workers); --mcs-timeout (default 20 s) caps the MCS time;
+  * a supervisor tracks which series each worker is on: a worker that dies is recorded as 'crashed'
+    (RDKit can crash natively) and one stuck longer than --series-timeout (default 600 s, e.g. a runaway
+    R-group decomposition eating tens of GB) is killed and recorded as 'timeout'; neither is retried;
   * RG files go to <out>/rgfiles/<series_id>.rgf, one table per series to <out>/tables/.
 
 The MCS / decomposition / RG-file code is the one verified in streamlit/pipeline.py.
@@ -22,8 +25,8 @@ import logging
 import os
 import sys
 import time
-from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
-from concurrent.futures.process import BrokenProcessPool
+import multiprocessing as mp
+from multiprocessing.connection import wait as conn_wait
 from pathlib import Path
 
 import pandas as pd
@@ -69,8 +72,43 @@ def _init_worker(sample, timeout):
     logging.getLogger().setLevel(logging.ERROR)  # silence per-series MCS warnings; they would garble the bar
 
 
-def make_pool(args, workers):
-    return ProcessPoolExecutor(workers, initializer=_init_worker, initargs=(args.max_series_size, args.mcs_timeout))
+def _worker(conn, sample, timeout):
+    _init_worker(sample, timeout)
+    while True:
+        conn.send(run_series(conn.recv()))
+
+
+class Slot:
+    """One persistent worker process and the series it is on, so a crash or hang is attributable."""
+
+    def __init__(self, args):
+        self.args = args
+        self.start()
+
+    def start(self):
+        self.conn, child = mp.Pipe()
+        self.proc = mp.Process(target=_worker, daemon=True,
+                               args=(child, self.args.max_series_size, self.args.mcs_timeout))
+        self.proc.start()
+        child.close()  # parent must not hold the child's end, or a dead worker would never show as EOF
+        self.task = None
+
+    def submit(self, task):
+        self.task, self.t0 = task, time.time()
+        self.conn.send(task)
+
+    def restart(self):
+        self.proc.kill()
+        self.proc.join()
+        self.conn.close()
+        self.start()
+
+
+def lost_row(task, status, message, seconds):
+    row = dict.fromkeys(FIELDS, "")
+    row.update(series_id=task[0], doc_chembl_id=task[1], target_chembl_id=task[2], assay_type=task[3],
+               n_compounds=task[4].molregno.nunique(), status=status, message=message, seconds=round(seconds, 1))
+    return row
 
 
 def run_series(task):
@@ -78,6 +116,8 @@ def run_series(task):
     sid, doc, target, atype, group, out, min_series = task
     if os.environ.get("_RG_TEST_CRASH") == sid:
         os._exit(1)  # test hook: simulates the native RDKit crash (Windows 0xc0000005)
+    if os.environ.get("_RG_TEST_HANG") == sid:
+        time.sleep(1e6)  # test hook: simulates a runaway computation
     t0 = time.time()
     row = dict.fromkeys(FIELDS, "")
     row.update(series_id=sid, doc_chembl_id=doc, target_chembl_id=target, assay_type=atype,
@@ -104,22 +144,6 @@ def run_series(task):
     return row
 
 
-def run_isolated(task, args):
-    """Re-run one series alone. RDKit can crash natively (access violation) and kill its worker; the series
-    is then recorded as 'crashed' (never retried on resume) instead of taking the whole run down."""
-    ex = make_pool(args, 1)
-    try:
-        return ex.submit(run_series, task).result()
-    except BrokenProcessPool:
-        row = dict.fromkeys(FIELDS, "")
-        row.update(series_id=task[0], doc_chembl_id=task[1], target_chembl_id=task[2], assay_type=task[3],
-                   n_compounds=task[4].molregno.nunique(), status="crashed",
-                   message="worker process died (native RDKit crash)")
-        return row
-    finally:
-        ex.shutdown(wait=False, cancel_futures=True)
-
-
 def iter_tasks(df, done, out, args):
     for (doc_id, doc, target, atype), g in df.groupby(KEYS, dropna=False, sort=True):
         sid = f"{doc}_{target}_{atype}"
@@ -141,6 +165,9 @@ def main():
     ap.add_argument("--mcs-timeout", type=int, default=20,
                     help="Seconds per MCS attempt (prep_updated.py uses 60). Non-congeneric series burn "
                          "up to 3x this before being rejected; lower = faster but may miss big series")
+    ap.add_argument("--series-timeout", type=int, default=600,
+                    help="Kill a worker stuck on one series longer than this many seconds; the series is "
+                         "recorded as 'timeout' and not retried")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--lead-doc-filter", action="store_true",
                     help="Also require the strict lead-optimisation document filter (prep_updated default; slow)")
@@ -183,47 +210,52 @@ def main():
             fh.flush()  # progress survives a crash/Ctrl-C
             counts[row["status"]] = counts.get(row["status"], 0) + 1
             accepted += row["status"] == "ok"
-            if row["status"] in ("error", "crashed"):
+            if row["status"] in ("error", "crashed", "timeout"):
                 bar.write(f"{row['status'].upper()} {row['series_id']}: {row['message']}")
             bar.update(row["status"] == "ok" if by_accepted else 1)
             bar.set_postfix(counts)
 
-        ex = make_pool(args, args.workers)
-        pending, exhausted = {}, False  # future -> task
+        slots = [Slot(args) for _ in range(args.workers)]
+        exhausted = False
         try:
             while True:
-                while not exhausted and len(pending) < args.workers * 2:
-                    if args.max_accepted and accepted + len(pending) >= args.max_accepted:
-                        break
-                    t = next(tasks, None)
-                    if t is None:
-                        exhausted = True
-                        break
-                    pending[ex.submit(run_series, t)] = t
-                if not pending:
+                busy_n = sum(sl.task is not None for sl in slots)
+                for sl in slots:
+                    if sl.task is None and not exhausted:
+                        if args.max_accepted and accepted + busy_n >= args.max_accepted:
+                            break
+                        t = next(tasks, None)
+                        if t is None:
+                            exhausted = True
+                            break
+                        sl.submit(t)
+                        busy_n += 1
+                busy = [sl for sl in slots if sl.task is not None]
+                if not busy:
                     break
-                finished, _ = wait(pending, return_when=FIRST_COMPLETED)
-                lost = []
-                for f in finished:
-                    task = pending.pop(f)
-                    try:
-                        record(f.result())
-                    except BrokenProcessPool:
-                        lost.append(task)
-                if lost:  # a worker died: the pool is unusable and every series still in flight is a suspect
-                    lost += list(pending.values())
-                    pending.clear()
-                    ex.shutdown(wait=False, cancel_futures=True)
-                    bar.write(f"A worker crashed; re-running {len(lost)} in-flight series one by one to find it")
-                    for task in lost:
-                        record(run_isolated(task, args))
-                    ex = make_pool(args, args.workers)
+                ready = conn_wait([sl.conn for sl in busy], timeout=5)
+                now = time.time()
+                for sl in busy:
+                    if sl.conn in ready:
+                        try:
+                            row = sl.conn.recv()
+                        except (EOFError, OSError):  # worker died while on this series
+                            row = lost_row(sl.task, "crashed", "worker process died (native RDKit crash)", now - sl.t0)
+                            sl.restart()
+                    elif now - sl.t0 > args.series_timeout:  # alive but stuck: kill it, its memory goes with it
+                        row = lost_row(sl.task, "timeout", f"killed after {args.series_timeout}s", now - sl.t0)
+                        sl.restart()
+                    else:
+                        continue
+                    sl.task = None
+                    record(row)
         except KeyboardInterrupt:
             bar.close()
             logging.warning("Interrupted. Finished series are saved; run the same command again to resume.")
-            ex.shutdown(wait=False, cancel_futures=True)
             sys.exit(130)
-        ex.shutdown()
+        finally:
+            for sl in slots:
+                sl.proc.kill()
     bar.close()
     logging.info("Done in %.0f s: %s. %d series with RG files in %s", time.time() - started, counts, accepted,
                  out / "rgfiles")
