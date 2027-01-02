@@ -1,10 +1,10 @@
 """Extract clean text, claims, and example blocks from the saved Google Patents HTML."""
 from pathlib import Path
-import csv, json, re
+import csv, json, re, sys
 from bs4 import BeautifulSoup
 
-PATENT_ID = "US7026326B2"
-OUT = Path("outputs"); OUT.mkdir(exist_ok=True)
+PATENT_ID = sys.argv[1] if len(sys.argv) > 1 else "US7026326B2"
+OUT = Path("outputs") / PATENT_ID; OUT.mkdir(parents=True, exist_ok=True)
 soup = BeautifulSoup(Path("data", f"{PATENT_ID}.html").read_text(encoding="utf-8"), "lxml")
 
 # Join subscripts/superscripts inline (R<sup>1</sup> -> R1) and mark structure images.
@@ -39,7 +39,7 @@ for node in claims_sec.select("div.claim[id^=CLM-]"):
 
 # Examples: each <heading>Example N</heading> up to the next heading of that kind.
 body = soup.find("section", itemprop="description")
-heads = [h for h in body.find_all("heading") if re.fullmatch(r"Example\s+\d+[A-Z]?", h.get_text(strip=True))]
+heads = [h for h in body.find_all("heading") if re.fullmatch(r"Example\s+\d+[A-Z]?", h.get_text(strip=True), re.I)]
 example_rows = []
 for h in heads:
     name_el = h.find_next(string=lambda s: s.strip())
@@ -81,4 +81,4 @@ report = {"patent_id": PATENT_ID, "description_chars": len(description), "claims
 (OUT / "parse_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
 print(report)
 # Fail loudly instead of silently writing empty lists (the original bug).
-assert report["claims_found"] == 8 and report["examples_found"] > 0 and definitions, report
+assert report["claims_found"] > 0 and report["examples_found"] > 0 and definitions, report

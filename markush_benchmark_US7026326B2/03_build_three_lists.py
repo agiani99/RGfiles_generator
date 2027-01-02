@@ -8,11 +8,13 @@ List 3 = substituents of the exemplified compounds: name -> SMILES (OPSIN), then
 """
 from pathlib import Path
 import re
+import sys
 import pandas as pd
 from py2opsin import py2opsin
 from rdkit import Chem
 
-OUT = Path("outputs")
+PATENT_ID = sys.argv[1] if len(sys.argv) > 1 else "US7026326B2"
+OUT = Path("outputs") / PATENT_ID
 claims = pd.read_csv(OUT / "claims_raw.csv", dtype=str).fillna("")
 defs = pd.read_csv(OUT / "markush_definition_candidates.csv", dtype=str).fillna("")
 examples = pd.read_csv(OUT / "example_headings.csv", dtype=str).fillna("")
@@ -28,11 +30,12 @@ VAR = re.compile(r"\b(R[0-9a-z]|V|W|X|n)\s+is\s+(.*?)(?=(?:;\s*(?:and\s+)?|,\s+)
 rows = []
 for _, c in claims.iterrows():
     num, text = c["claim_number"], c["claim_text"].replace("\r", "")
-    if num == "5":  # species claim: "... selected from: A; B; C."
-        names = [re.sub(r"^and\s+", "", n.strip(" .")) for n in text.split("selected from:")[1].split(";") if n.strip(" .")]
-        rows += [{"claim_number": num, "depends_on_claim": "", "variable": "species",
+    sp = re.split(r"(?:selected from|compounds? is|compounds? are):", text)
+    if len(sp) > 1:  # species claim: "... selected from: A; B; C." / "... the compound is: A; B; and C."
+        names = [re.sub(r"^and\s+", "", n.strip(" .")) for n in sp[1].split(";") if n.strip(" .")]
+        rows += [{"claim_number": num, "depends_on_claim": c["depends_on_claim"], "variable": "species",
                   "claim_limited_alternatives": n, "reviewer_status": "needs_review"} for n in names]
-    elif num in {"1", "2", "3", "4"}:
+    else:
         for m in VAR.finditer(re.sub(r"\s+", " ", text)):
             rows.append({"claim_number": num, "depends_on_claim": c["depends_on_claim"], "variable": m.group(1),
                          "claim_limited_alternatives": m.group(2).strip(" ."), "reviewer_status": "needs_review"})
@@ -53,49 +56,53 @@ for i in examples.index[examples["smiles"] == ""]:
     examples.at[i, "smiles"] = py2opsin(re.sub(STEREO, "", names[i]), output_format="SMILES")
     examples.at[i, "name_note"] = "stereo descriptors dropped to parse" if examples.at[i, "smiles"] else ""
 
-def frag(mol, ring, bond_idx):
-    """SMILES of the substituent hanging off `ring` through bond `bond_idx`."""
-    b = mol.GetBondWithIdx(bond_idx)
-    cut = Chem.FragmentOnBonds(mol, [bond_idx], addDummies=True)
-    frags = Chem.GetMolFrags(cut, asMols=False, sanitizeFrags=False)
-    out_atom = b.GetBeginAtomIdx() if b.GetEndAtomIdx() in ring else b.GetEndAtomIdx()
-    idx = next(f for f in frags if out_atom in f)
-    return re.sub(r"\[\d+\*\]", "*", Chem.MolFragmentToSmiles(cut, atomsToUse=list(idx)))
+# Heuristic R3/R4 split (aryl + pyridyl on one 6-ring) only makes sense for the US7026326B2 scaffold;
+# other patents are decomposed onto their own core in 04_rgfile_and_tmap.py.
+res = [{} for _ in examples.index]
+if PATENT_ID == "US7026326B2":
+    def frag(mol, ring, bond_idx):
+        """SMILES of the substituent hanging off `ring` through bond `bond_idx`."""
+        b = mol.GetBondWithIdx(bond_idx)
+        cut = Chem.FragmentOnBonds(mol, [bond_idx], addDummies=True)
+        frags = Chem.GetMolFrags(cut, asMols=False, sanitizeFrags=False)
+        out_atom = b.GetBeginAtomIdx() if b.GetEndAtomIdx() in ring else b.GetEndAtomIdx()
+        idx = next(f for f in frags if out_atom in f)
+        return re.sub(r"\[\d+\*\]", "*", Chem.MolFragmentToSmiles(cut, atomsToUse=list(idx)))
 
-def classify(mol, atom_idx):
-    a = mol.GetAtomWithIdx(atom_idx)
-    if not a.GetIsAromatic():
-        return "other"
-    ring = min((r for r in mol.GetRingInfo().AtomRings() if atom_idx in r), key=len)
-    hetero = sum(mol.GetAtomWithIdx(i).GetSymbol() != "C" for i in ring)
-    return "aryl" if hetero == 0 else ("pyridyl" if len(ring) == 6 and hetero == 1 else "other")
+    def classify(mol, atom_idx):
+        a = mol.GetAtomWithIdx(atom_idx)
+        if not a.GetIsAromatic():
+            return "other"
+        ring = min((r for r in mol.GetRingInfo().AtomRings() if atom_idx in r), key=len)
+        hetero = sum(mol.GetAtomWithIdx(i).GetSymbol() != "C" for i in ring)
+        return "aryl" if hetero == 0 else ("pyridyl" if len(ring) == 6 and hetero == 1 else "other")
 
-res = []
-for smi in examples["smiles"]:
-    r = {"R3_candidate_aryl": "", "R4_candidate_pyridyl": "", "R1_R2_and_other_substituents": "", "note": ""}
-    mol = Chem.MolFromSmiles(smi) if smi else None
-    if mol is None:
-        r["note"] = "OPSIN could not parse name"; res.append(r); continue
-    best = None
-    for ring in mol.GetRingInfo().AtomRings():
-        if len(ring) != 6:
-            continue
-        subs = []
-        for bond in mol.GetBonds():
-            i, j = bond.GetBeginAtomIdx(), bond.GetEndAtomIdx()
-            if (i in ring) != (j in ring) and not bond.IsInRing():
-                out = j if i in ring else i
-                subs.append((classify(mol, out), frag(mol, ring, bond.GetIdx())))
-        kinds = {k for k, _ in subs}
-        if {"aryl", "pyridyl"} <= kinds:
-            best = subs; break
-    if best is None:
-        r["note"] = "central ring with aryl+pyridyl not found"
-    else:
-        r["R3_candidate_aryl"] = " | ".join(s for k, s in best if k == "aryl")
-        r["R4_candidate_pyridyl"] = " | ".join(s for k, s in best if k == "pyridyl")
-        r["R1_R2_and_other_substituents"] = " | ".join(s for k, s in best if k == "other")
-    res.append(r)
+    res = []
+    for smi in examples["smiles"]:
+        r = {"R3_candidate_aryl": "", "R4_candidate_pyridyl": "", "R1_R2_and_other_substituents": "", "note": ""}
+        mol = Chem.MolFromSmiles(smi) if smi else None
+        if mol is None:
+            r["note"] = "OPSIN could not parse name"; res.append(r); continue
+        best = None
+        for ring in mol.GetRingInfo().AtomRings():
+            if len(ring) != 6:
+                continue
+            subs = []
+            for bond in mol.GetBonds():
+                i, j = bond.GetBeginAtomIdx(), bond.GetEndAtomIdx()
+                if (i in ring) != (j in ring) and not bond.IsInRing():
+                    out = j if i in ring else i
+                    subs.append((classify(mol, out), frag(mol, ring, bond.GetIdx())))
+            kinds = {k for k, _ in subs}
+            if {"aryl", "pyridyl"} <= kinds:
+                best = subs; break
+        if best is None:
+            r["note"] = "central ring with aryl+pyridyl not found"
+        else:
+            r["R3_candidate_aryl"] = " | ".join(s for k, s in best if k == "aryl")
+            r["R4_candidate_pyridyl"] = " | ".join(s for k, s in best if k == "pyridyl")
+            r["R1_R2_and_other_substituents"] = " | ".join(s for k, s in best if k == "other")
+        res.append(r)
 
 l3 = pd.concat([examples, pd.DataFrame(res)], axis=1)
 l3["reviewer_status"] = "needs_review"
