@@ -1,0 +1,35 @@
+﻿claim_number,depends_on_claim,variable,claim_limited_alternatives,reviewer_status
+1,,n,"0, 1 or 2",needs_review
+1,,R1,"a saturated or unsaturated 5-, 6- or 7-membered, ring containing 1 or 2 N atoms and 0 or 1 atoms selected from O and S, wherein the ring may be fused with a benzo group, and is substituted by 0, 1 or 2 oxo groups, and wherein R1 is additionally substituted by 0, 1, 2 or 3 substiruents selected from Rd and C1-4alkylRd",needs_review
+1,,R2,"C1-6alkyl substituted by 1, 2 or 3 Rd groups and 0 or 1 Rc groups, which are substituted by 0, 1 or 2 Rd groups, wherein R2 is not —C(═O)Obenzyl; and wherein —R1—R2 is not 3-benzylpiperazin-1-yl",needs_review
+1,,R3,"aryl substituted by 0, 1, 2 or 3 substituents selected from Rf and Rd",needs_review
+1,,R4,pyridine or pyrimidine; provided that the total number of Rc groups substituted on R3 is 0 or 1,needs_review
+1,,R5,"independently at each instance H, C1-8alkyl or C1-6alkylRc both of which are substituted by 0, 1, 2 or 3 substituents selected from Rd",needs_review
+1,,R6,"independently at each instance C1-8alkyl or C1-6alkylRc both of which are substituted by 0, 1, 2 or 3 substituents selected from Rd; or R6 is Rd",needs_review
+1,,R7,"independently hydrogen, —C1-6alkyl or —C1-4alkylRc wherein any carbon atom in the preceding is substituted by 0–3 substituents selected from Rd",needs_review
+1,,Ra,independently at each instance H or Rb,needs_review
+1,,Rb,"independently at each instance C1-8alkyl, Rc or C1-4alkylRc each of which is substituted by 0, 1, 2 or 3 substituents independently selected from Rd",needs_review
+1,,Rc,"independently at each instance aryl or a saturated or unsaturated 5-, 6- or 7-membered heterocyclic ring containing 1, 2 or 3 atoms selected from N, O and S, wherein the ring is fused with 0 or 1 benzo groups and 0 or 1 saturated or unsaturated 5-, 6- or 7-membered heterocyclic ring containing 1, 2 or 3 atoms selected from N, O and S; wherein any heterocyclic ring is substituted by 0, 1 or 2 oxo groups",needs_review
+1,,Rd,"independently in each instance C1-6alkyl, halo, C1-4haloalkyl, cyano, —C(═O)Rf, —C(═O)ORe, —C(═O)NRgRg, —C(═NRg)NRgRg, —ORe, —OC(═O)Re, —OC(═O)NRgRg, —OC(═O)N(Rh)S(═O)2Rf, —SRe, —S(═O)Rf, —S(═O)2Rf, —S(═O)2NRgRg, —S(═O)2N(Rh)C(═O)Rf, —S(═O)2N(Rh)C(═O)ORf, —S(═O)2—N(Rh)C(═O)NRgRg, —NRgRg, —N(Rh)C(═O)Re, —N(Rh)C(═O)ORf, —N(Rh)C(═O)NRgRg, —N(Rh)C(═NRg)NRgRg, —N(Rh)S(═O)2Rf or —N(Rh)S(═O)2NRgRg",needs_review
+1,,Re,independently at each instance hydrogen or Rf,needs_review
+1,,Rf,"independently at each instance Rc or C1-8alkyl, either of which is substituted by 0–3 substituents selected from —NRgRg, —C(═O)ORi, —ORi, —N(Ri)C(═O)Rk, —N(Ri)C(═O)ORi, —N(Ri)S(═O)2Rk, —S(═O)nRk, cyano, halo, —OC1-4alkylRc, —S(═O)nC1-4alkylRc and Rc, wherein any Rc in Rf may be further substituted by C1-8alkyl or C1-4haloalkyl",needs_review
+1,,Rg,"independently at each instance hydrogen, Rc, C1-10alkyl or —C1-4alkylRc, wherein the each is substituted by 0–3 substituents selected from —NRiRi, —N(Ri)C(═O)Rk, —N(Ri)C(═O)ORk, —N(Ri)S(═O)2Rk, —ORi, —S(═O)nRk, cyano, C1-8alkyl and C1-4haloalkyl",needs_review
+1,,Rh,"independently at each instance hydrogen, C1-8alkyl or C1-4alkylRc each of which is substituted by 0–3 substituents selected from —NRiRi, —N(Ri)C(═O)Rk, —N(Ri)C(═O)ORk, —N(Ri)S(═O)2Rk, —ORi, —S(═O)nRk, cyano, C1-8alkyl and C1-4haloalkyl",needs_review
+1,,Ri,Rk or hydrogen,needs_review
+1,,Rk,"C1-6alkyl, phenyl or benzyl",needs_review
+1,,V,—N═ or —NR5,needs_review
+1,,W,—N═ or —NR5,needs_review
+1,,X,"—CR6═, C═O, C═S or C═NR7; wherein the total number of —NR5—, C═O, C═S or C═NR7 groups represented by V, W and X must be 0 or 2",needs_review
+2,1,R1,"a saturated or unsaturated 5- or 6-membered, ring containing 1 or 2 N atoms",needs_review
+3,2,R1,"a saturated 5- or 6-membered, ring containing 1 N atom",needs_review
+3,2,R2,"C1-6alkyl substituted by 1 group selected from —ORe and —NRgRg, and 0 or 1 Rd groups",needs_review
+4,1,R2,"C1-6alkyl substituted by 1 or 2 Rd groups and 1 Rc group, which is substituted by 0, 1 or 2 Rd groups, wherein R2 is not —C(═O)Obenzyl; and wherein —R1—R2 is not 3-benzylpiperazin-1-yl",needs_review
+5,,species,5-(4-Chloro-phenyl)-2-[2-(R)-isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-3H-pyrimidin-4-one,needs_review
+5,,species,5-(4-Chloro-phenyl)-2-[2-(S)-isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-3H-pyrimidin-4-one,needs_review
+5,,species,5-(3-Bromo-phenyl)-2-[2-(isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-3H-pyrimidin-4-one,needs_review
+5,,species,2-[2-(Isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-5-(3H-pyrimidin-4-one,needs_review
+5,,species,5-(3-Cyclopropyl-phenyl)-2-[2-(isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-3H-pyrimidin-4-one,needs_review
+5,,species,2-[2-(Isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-6-pyridin-4-yl-5-m-tolyl-3H-pyrimidin-4-one,needs_review
+5,,species,2-[2-(Isopropylamino-methyl)-pyrrolidin-1-yl]-3-methyl-5-naphthalen-2-yl-6-pyridin-4-yl-3H-pyrimidin-4-one,needs_review
+5,,species,6-(2-Chloro-pyridin-4-yl)-2-(2-methoxymethyl-pyrrolidin-1-yl)-3-methyl-5-m-tolyl-3H-pyrimidin-4-one,needs_review
+5,,species,2-(2-Methoxymethyl-pyrrolidin-1-yl)-3-methyl-6-[2-(1-phenyl-ethylamino)-pyridin-4-yl]-5-m-tolyl-3H-pyrimidin-4-one,needs_review

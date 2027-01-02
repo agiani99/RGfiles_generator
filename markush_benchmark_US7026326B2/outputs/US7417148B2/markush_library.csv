@@ -1,0 +1,353 @@
+﻿compound_id,smiles,level,R1,R2,R,example,R1_name,R2_name,R_name
+MK00000,CC(C)Oc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,Clc1ccc([*:1])c(Cl)c1,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=1, X=CH, R2=Me",isopropyl
+MK00001,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,1,COc1cc([*:1])c(C)cc1C,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00002,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,1,COc1cc([*:1])c(C)cc1C,CCCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00003,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OCC)CC1,1,COc1cc([*:1])c(C)cc1C,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00004,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00005,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OCC)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OMe",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00006,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00007,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCCN1CCN(CCC[*:2])CC1,C[*:3],,"3,4,5-triOMe",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00008,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OCC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"3,4,5-triOMe",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00009,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,1,COc1ccc(C)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00010,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,1,COc1ccc(C)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,C[*:3],,2-Me-5-OMe,CCCN1CCN(CCC[*:2])CC1,methyl
+MK00011,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OCC)CC1,1,COc1ccc(C)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,2-Me-5-OMe,CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00012,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,1,COc1ccc(Cl)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00013,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,C[*:3],,2-Cl-5-OMe,CCCN1CCN(CCC[*:2])CC1,methyl
+MK00014,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OCC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00015,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OCC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00016,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OCC)c(Cl)cc4Cl)c3cc2OC)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00017,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OCC)c(Cl)cc4Cl)c3cc2OCC)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00018,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,1,Cc1ccc([*:1])c(C)c1,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00019,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,1,Cc1ccc([*:1])c(C)c1,CCCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00020,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OCC)CC1,1,Cc1ccc([*:1])c(C)c1,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00021,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl",CCCN1CCN(CCC[*:2])CC1,isopropyl
+MK00022,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00023,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OCC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl",CCCN1CCN(CCC[*:2])CC1,ethyl
+MK00024,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1cc([*:1])c(C)cc1C,CN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Me",propyl
+MK00025,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])c(C)cc1C,CCN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Et",propyl
+MK00026,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,COc1cc([*:1])c(C)cc1C,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00027,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=1, X=CH, R2=Me",propyl
+MK00028,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=1, X=CH, R2=Et",propyl
+MK00029,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00030,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1cc([*:1])cc(OC)c1OC,CN1CCC(C[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Me",propyl
+MK00031,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(C[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Et",propyl
+MK00032,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00033,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1ccc(C)c([*:1])c1,CN1CCC(C[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Me",propyl
+MK00034,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1ccc(C)c([*:1])c1,CCN1CCC(C[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Et",propyl
+MK00035,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,COc1ccc(C)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,CCCN1CCN(CCC[*:2])CC1,propyl
+MK00036,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1ccc(Cl)c([*:1])c1,CN1CCC(C[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Me",propyl
+MK00037,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCN1CCC(C[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Et",propyl
+MK00038,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,CCCN1CCN(CCC[*:2])CC1,propyl
+MK00039,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Me",propyl
+MK00040,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Et",propyl
+MK00041,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00042,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,Cc1ccc([*:1])c(C)c1,CN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diMe","n=1, X=CH, R2=Me",propyl
+MK00043,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,Cc1ccc([*:1])c(C)c1,CCN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diMe","n=1, X=CH, R2=Et",propyl
+MK00044,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,Cc1ccc([*:1])c(C)c1,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00045,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,Clc1ccc([*:1])c(Cl)c1,CN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl","n=1, X=CH, R2=Me",propyl
+MK00046,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(C[*:2])CC1,CCC[*:3],,"2,4-diCl","n=1, X=CH, R2=Et",propyl
+MK00047,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CCC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl",CCCN1CCN(CCC[*:2])CC1,propyl
+MK00048,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,1,COc1cc([*:1])c(C)cc1C,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Et",isopropyl
+MK00049,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,1,COc1cc([*:1])c(C)cc1C,CCN1CCC(C[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Et",methyl
+MK00050,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=1, X=CH, R2=Et",isopropyl
+MK00051,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Et",isopropyl
+MK00052,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(C[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Et",methyl
+MK00053,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,1,COc1ccc(C)c([*:1])c1,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Et",isopropyl
+MK00054,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,1,COc1ccc(C)c([*:1])c1,CCN1CCC(C[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Et",methyl
+MK00055,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,1,COc1ccc(Cl)c([*:1])c1,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Et",isopropyl
+MK00056,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCN1CCC(C[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Et",methyl
+MK00057,CCN1CCC(COc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,1,Cc1ccc([*:1])c(C)c1,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=1, X=CH, R2=Et",isopropyl
+MK00058,CCN1CCC(COc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,1,Cc1ccc([*:1])c(C)c1,CCN1CCC(C[*:2])CC1,C[*:3],,"2,4-diMe","n=1, X=CH, R2=Et",methyl
+MK00059,CCN1CCC(COc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=1, X=CH, R2=Et",isopropyl
+MK00060,CCN1CCC(COc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(C[*:2])CC1,C[*:3],,"2,4-diCl","n=1, X=CH, R2=Et",methyl
+MK00061,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,1,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Me",isopropyl
+MK00062,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OCC)cc23)c(Cl)cc1Cl,1,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Me",ethyl
+MK00063,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(CC)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Et",isopropyl
+MK00064,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(CC)CC4)c(OC)cc23)c(Cl)cc1Cl,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Et",methyl
+MK00065,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(CC)CC4)c(OCC)cc23)c(Cl)cc1Cl,1,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=1, X=CH, R2=Et",ethyl
+MK00066,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1cc([*:1])c(C)cc1C,CN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Me",ethyl
+MK00067,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])c(C)cc1C,CCN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Et",ethyl
+MK00068,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diCl-5-OMe","n=1, X=CH, R2=Et",ethyl
+MK00069,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1cc([*:1])cc(OC)c1OC,CN1CCC(C[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Me",ethyl
+MK00070,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(C[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Et",ethyl
+MK00071,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1ccc(C)c([*:1])c1,CN1CCC(C[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Me",ethyl
+MK00072,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1ccc(C)c([*:1])c1,CCN1CCC(C[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Et",ethyl
+MK00073,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,COc1ccc(Cl)c([*:1])c1,CN1CCC(C[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Me",ethyl
+MK00074,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,COc1ccc(Cl)c([*:1])c1,CCN1CCC(C[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Et",ethyl
+MK00075,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,Cc1ccc([*:1])c(C)c1,CN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diMe","n=1, X=CH, R2=Me",ethyl
+MK00076,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,Cc1ccc([*:1])c(C)c1,CCN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diMe","n=1, X=CH, R2=Et",ethyl
+MK00077,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,1,Clc1ccc([*:1])c(Cl)c1,CN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diCl","n=1, X=CH, R2=Me",ethyl
+MK00078,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(CC)CC1,1,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(C[*:2])CC1,CC[*:3],,"2,4-diCl","n=1, X=CH, R2=Et",ethyl
+MK00079,COc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)cc1C,1,COc1cc([*:1])c(C)cc1C,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=1, X=CH, R2=Me",isopropyl
+MK00080,COc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,1,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=1, X=CH, R2=Me",isopropyl
+MK00081,COc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)cc(OC)c1OC,1,COc1cc([*:1])cc(OC)c1OC,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=1, X=CH, R2=Me",isopropyl
+MK00082,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c1,1,COc1ccc(C)c([*:1])c1,CN1CCC(C[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=1, X=CH, R2=Me",isopropyl
+MK00083,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c1,1,COc1ccc(Cl)c([*:1])c1,CN1CCC(C[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=1, X=CH, R2=Me",isopropyl
+MK00084,Cc1ccc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)c1,1,Cc1ccc([*:1])c(C)c1,CN1CCC(C[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=1, X=CH, R2=Me",isopropyl
+MK00085,CC(C)Oc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=2, X=CH, R2=Me",isopropyl
+MK00086,CC(C)Oc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=3, X=CH, R2=Me",isopropyl
+MK00087,CC(C)Oc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=3, X=N, R2=Me",isopropyl
+MK00088,CC(C)Oc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=2, X=N, R2=Me",isopropyl
+MK00089,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Me",propyl
+MK00090,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Et",propyl
+MK00091,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Me",propyl
+MK00092,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Et",propyl
+MK00093,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Me",propyl
+MK00094,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Et",propyl
+MK00095,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Me",propyl
+MK00096,CCCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Et",propyl
+MK00097,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Me",propyl
+MK00098,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Et",propyl
+MK00099,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Me",propyl
+MK00100,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Et",propyl
+MK00101,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=3, X=N, R2=Me",propyl
+MK00102,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=3, X=N, R2=Et",propyl
+MK00103,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=2, X=N, R2=Me",propyl
+MK00104,CCCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OMe","n=2, X=N, R2=Et",propyl
+MK00105,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Me",propyl
+MK00106,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Et",propyl
+MK00107,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Me",propyl
+MK00108,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Et",propyl
+MK00109,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Me",propyl
+MK00110,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Et",propyl
+MK00111,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Me",propyl
+MK00112,CCCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Et",propyl
+MK00113,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Me",propyl
+MK00114,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Et",propyl
+MK00115,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Me",propyl
+MK00116,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Et",propyl
+MK00117,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Me",propyl
+MK00118,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Et",propyl
+MK00119,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Me",propyl
+MK00120,CCCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CCC[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Et",propyl
+MK00121,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Me",propyl
+MK00122,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Et",propyl
+MK00123,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Me",propyl
+MK00124,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Et",propyl
+MK00125,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Me",propyl
+MK00126,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Et",propyl
+MK00127,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Me",propyl
+MK00128,CCCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CCC[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Et",propyl
+MK00129,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Me",propyl
+MK00130,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Et",propyl
+MK00131,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Me",propyl
+MK00132,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Et",propyl
+MK00133,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Me",propyl
+MK00134,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Et",propyl
+MK00135,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Me",propyl
+MK00136,CCCOc1cc2c(Nc3cc(OCC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Et",propyl
+MK00137,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=2, X=CH, R2=Me",propyl
+MK00138,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=2, X=CH, R2=Et",propyl
+MK00139,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=3, X=CH, R2=Me",propyl
+MK00140,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=3, X=CH, R2=Et",propyl
+MK00141,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=3, X=N, R2=Me",propyl
+MK00142,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=3, X=N, R2=Et",propyl
+MK00143,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=2, X=N, R2=Me",propyl
+MK00144,CCCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diMe","n=2, X=N, R2=Et",propyl
+MK00145,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=2, X=CH, R2=Me",propyl
+MK00146,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=2, X=CH, R2=Et",propyl
+MK00147,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=3, X=CH, R2=Me",propyl
+MK00148,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=3, X=CH, R2=Et",propyl
+MK00149,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=3, X=N, R2=Me",propyl
+MK00150,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CCC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=3, X=N, R2=Et",propyl
+MK00151,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=2, X=N, R2=Me",propyl
+MK00152,CCCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CC[*:2])CC1,CCC[*:3],,"2,4-diCl","n=2, X=N, R2=Et",propyl
+MK00153,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Et",isopropyl
+MK00154,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Et",methyl
+MK00155,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Et",isopropyl
+MK00156,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Et",methyl
+MK00157,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Et",isopropyl
+MK00158,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CCC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Et",methyl
+MK00159,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Et",isopropyl
+MK00160,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Et",methyl
+MK00161,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Et",isopropyl
+MK00162,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Et",methyl
+MK00163,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=3, X=CH, R2=Et",isopropyl
+MK00164,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diMe","n=3, X=CH, R2=Et",methyl
+MK00165,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=3, X=CH, R2=Et",isopropyl
+MK00166,CCN1CCC(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diCl","n=3, X=CH, R2=Et",methyl
+MK00167,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Et",isopropyl
+MK00168,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Et",methyl
+MK00169,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Et",isopropyl
+MK00170,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Et",methyl
+MK00171,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Et",isopropyl
+MK00172,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Et",methyl
+MK00173,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Et",isopropyl
+MK00174,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Et",methyl
+MK00175,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Et",isopropyl
+MK00176,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Et",methyl
+MK00177,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=2, X=CH, R2=Et",isopropyl
+MK00178,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diMe","n=2, X=CH, R2=Et",methyl
+MK00179,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=2, X=CH, R2=Et",isopropyl
+MK00180,CCN1CCC(CCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diCl","n=2, X=CH, R2=Et",methyl
+MK00181,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Et",isopropyl
+MK00182,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Et",methyl
+MK00183,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=3, X=N, R2=Et",isopropyl
+MK00184,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Et",isopropyl
+MK00185,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CCC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Et",methyl
+MK00186,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Et",isopropyl
+MK00187,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Et",methyl
+MK00188,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Et",isopropyl
+MK00189,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Et",methyl
+MK00190,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=3, X=N, R2=Et",isopropyl
+MK00191,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe","n=3, X=N, R2=Et",methyl
+MK00192,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=3, X=N, R2=Et",isopropyl
+MK00193,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl","n=3, X=N, R2=Et",methyl
+MK00194,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Et",isopropyl
+MK00195,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(C)cc4C)c3cc2OC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Et",methyl
+MK00196,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=2, X=N, R2=Et",isopropyl
+MK00197,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC(C)C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Et",isopropyl
+MK00198,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(OC)c(OC)c4)c3cc2OC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Et",methyl
+MK00199,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC(C)C)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Et",isopropyl
+MK00200,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4C)c3cc2OC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Et",methyl
+MK00201,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC(C)C)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Et",isopropyl
+MK00202,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)ccc4Cl)c3cc2OC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Et",methyl
+MK00203,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC(C)C)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=2, X=N, R2=Et",isopropyl
+MK00204,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4ccc(C)cc4C)c3cc2OC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diMe","n=2, X=N, R2=Et",methyl
+MK00205,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC(C)C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl","n=2, X=N, R2=Et",isopropyl
+MK00206,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4ccc(Cl)cc4Cl)c3cc2OC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diCl","n=2, X=N, R2=Et",methyl
+MK00207,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Me",isopropyl
+MK00208,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Me",methyl
+MK00209,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Me",ethyl
+MK00210,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(CC)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Et",isopropyl
+MK00211,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(CC)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Et",methyl
+MK00212,CCOc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(CC)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=2, X=CH, R2=Et",ethyl
+MK00213,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Me",isopropyl
+MK00214,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Me",methyl
+MK00215,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Me",ethyl
+MK00216,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(CC)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Et",isopropyl
+MK00217,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(CC)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Et",methyl
+MK00218,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(CC)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=3, X=CH, R2=Et",ethyl
+MK00219,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Me",isopropyl
+MK00220,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Me",methyl
+MK00221,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Me",ethyl
+MK00222,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(CC)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Et",isopropyl
+MK00223,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(CC)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Et",methyl
+MK00224,CCOc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(CC)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=3, X=N, R2=Et",ethyl
+MK00225,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Me",isopropyl
+MK00226,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Me",methyl
+MK00227,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Me",ethyl
+MK00228,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(CC)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Et",isopropyl
+MK00229,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(CC)CC4)c(OC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Et",methyl
+MK00230,CCOc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(CC)CC4)c(OCC)cc23)c(Cl)cc1Cl,2,CCOc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OEt","n=2, X=N, R2=Et",ethyl
+MK00231,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Me",ethyl
+MK00232,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Et",ethyl
+MK00233,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Me",ethyl
+MK00234,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Et",ethyl
+MK00235,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Me",ethyl
+MK00236,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Et",ethyl
+MK00237,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Me",ethyl
+MK00238,CCOc1cc2c(Nc3cc(OC)c(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])c(C)cc1C,CCN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Et",ethyl
+MK00239,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Et",ethyl
+MK00240,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Et",ethyl
+MK00241,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diCl-5-OMe","n=2, X=N, R2=Et",ethyl
+MK00242,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Me",ethyl
+MK00243,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Et",ethyl
+MK00244,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CCC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Me",ethyl
+MK00245,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Et",ethyl
+MK00246,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CCC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Me",ethyl
+MK00247,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CCC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Et",ethyl
+MK00248,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Me",ethyl
+MK00249,CCOc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1cc([*:1])cc(OC)c1OC,CCN1CCN(CC[*:2])CC1,CC[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Et",ethyl
+MK00250,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Me",ethyl
+MK00251,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Et",ethyl
+MK00252,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Me",ethyl
+MK00253,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Et",ethyl
+MK00254,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Me",ethyl
+MK00255,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Et",ethyl
+MK00256,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Me",ethyl
+MK00257,CCOc1cc2c(Nc3cc(OC)ccc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1ccc(C)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CC[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Et",ethyl
+MK00258,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Me",ethyl
+MK00259,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Et",ethyl
+MK00260,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Me",ethyl
+MK00261,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCC(CCC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Et",ethyl
+MK00262,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Me",ethyl
+MK00263,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CCC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Et",ethyl
+MK00264,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Me",ethyl
+MK00265,CCOc1cc2c(Nc3cc(OC)ccc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,COc1ccc(Cl)c([*:1])c1,CCN1CCN(CC[*:2])CC1,CC[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Et",ethyl
+MK00266,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diMe","n=2, X=CH, R2=Me",ethyl
+MK00267,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diMe","n=2, X=CH, R2=Et",ethyl
+MK00268,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diMe","n=3, X=CH, R2=Me",ethyl
+MK00269,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diMe","n=3, X=CH, R2=Et",ethyl
+MK00270,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe","n=3, X=N, R2=Me",ethyl
+MK00271,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diMe","n=3, X=N, R2=Et",ethyl
+MK00272,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diMe","n=2, X=N, R2=Me",ethyl
+MK00273,CCOc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,Cc1ccc([*:1])c(C)c1,CCN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diMe","n=2, X=N, R2=Et",ethyl
+MK00274,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diCl","n=2, X=CH, R2=Me",ethyl
+MK00275,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CC[*:2])CC1,CC[*:3],,"2,4-diCl","n=2, X=CH, R2=Et",ethyl
+MK00276,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diCl","n=3, X=CH, R2=Me",ethyl
+MK00277,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCC(CCC[*:2])CC1,CC[*:3],,"2,4-diCl","n=3, X=CH, R2=Et",ethyl
+MK00278,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl","n=3, X=N, R2=Me",ethyl
+MK00279,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CCC[*:2])CC1,CC[*:3],,"2,4-diCl","n=3, X=N, R2=Et",ethyl
+MK00280,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diCl","n=2, X=N, R2=Me",ethyl
+MK00281,CCOc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(CC)CC1,2,Clc1ccc([*:1])c(Cl)c1,CCN1CCN(CC[*:2])CC1,CC[*:3],,"2,4-diCl","n=2, X=N, R2=Et",ethyl
+MK00282,COc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Me",isopropyl
+MK00283,COc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=2, X=CH, R2=Me",isopropyl
+MK00284,COc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)cc(OC)c1OC,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Me",isopropyl
+MK00285,COc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=2, X=CH, R2=Me",methyl
+MK00286,COc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Me",isopropyl
+MK00287,COc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=3, X=CH, R2=Me",isopropyl
+MK00288,COc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)cc(OC)c1OC,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Me",isopropyl
+MK00289,COc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=3, X=CH, R2=Me",methyl
+MK00290,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Me",isopropyl
+MK00291,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=3, X=N, R2=Me",isopropyl
+MK00292,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)cc(OC)c1OC,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Me",isopropyl
+MK00293,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=3, X=N, R2=Me",methyl
+MK00294,COc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Me",isopropyl
+MK00295,COc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c(Cl)cc1Cl,2,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diCl-5-OMe","n=2, X=N, R2=Me",isopropyl
+MK00296,COc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)cc(OC)c1OC,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Me",isopropyl
+MK00297,COc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC)cc23)c(C)cc1C,2,COc1cc([*:1])c(C)cc1C,CN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diMe-5-OMe","n=2, X=N, R2=Me",methyl
+MK00298,COc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=2, X=CH, R2=Me",methyl
+MK00299,COc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCC(CCC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=3, X=CH, R2=Me",methyl
+MK00300,COc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CCC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=3, X=N, R2=Me",methyl
+MK00301,COc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,COc1cc([*:1])cc(OC)c1OC,CN1CCN(CC[*:2])CC1,C[*:3],,"3,4,5-triOMe","n=2, X=N, R2=Me",methyl
+MK00302,COc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diMe","n=2, X=CH, R2=Me",methyl
+MK00303,COc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diMe","n=3, X=CH, R2=Me",methyl
+MK00304,COc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diMe","n=3, X=N, R2=Me",methyl
+MK00305,COc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diMe","n=2, X=N, R2=Me",methyl
+MK00306,COc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CC[*:2])CC1,C[*:3],,"2,4-diCl","n=2, X=CH, R2=Me",methyl
+MK00307,COc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCC(CCC[*:2])CC1,C[*:3],,"2,4-diCl","n=3, X=CH, R2=Me",methyl
+MK00308,COc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CCC[*:2])CC1,C[*:3],,"2,4-diCl","n=3, X=N, R2=Me",methyl
+MK00309,COc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,2,Clc1ccc([*:1])c(Cl)c1,CN1CCN(CC[*:2])CC1,C[*:3],,"2,4-diCl","n=2, X=N, R2=Me",methyl
+MK00310,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Me",isopropyl
+MK00311,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=2, X=CH, R2=Me",methyl
+MK00312,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Me",isopropyl
+MK00313,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCC(CCC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=3, X=CH, R2=Me",methyl
+MK00314,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Me",isopropyl
+MK00315,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CCC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=3, X=N, R2=Me",methyl
+MK00316,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Me",isopropyl
+MK00317,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(C)c([*:1])c1,CN1CCN(CC[*:2])CC1,C[*:3],,2-Me-5-OMe,"n=2, X=N, R2=Me",methyl
+MK00318,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Me",isopropyl
+MK00319,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=2, X=CH, R2=Me",methyl
+MK00320,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Me",isopropyl
+MK00321,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCC(CCC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=3, X=CH, R2=Me",methyl
+MK00322,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Me",isopropyl
+MK00323,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CCC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=3, X=N, R2=Me",methyl
+MK00324,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Me",isopropyl
+MK00325,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC)cc23)c1,2,COc1ccc(Cl)c([*:1])c1,CN1CCN(CC[*:2])CC1,C[*:3],,2-Cl-5-OMe,"n=2, X=N, R2=Me",methyl
+MK00326,Cc1ccc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)c1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=2, X=CH, R2=Me",isopropyl
+MK00327,Cc1ccc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC(C)C)cc23)c(C)c1,2,Cc1ccc([*:1])c(C)c1,CN1CCC(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=3, X=CH, R2=Me",isopropyl
+MK00328,Cc1ccc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC(C)C)cc23)c(C)c1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CCC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=3, X=N, R2=Me",isopropyl
+MK00329,Cc1ccc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC(C)C)cc23)c(C)c1,2,Cc1ccc([*:1])c(C)c1,CN1CCN(CC[*:2])CC1,CC(C)[*:3],,"2,4-diMe","n=2, X=N, R2=Me",isopropyl
+MK00330,CCCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CCCN1CCN(CCC[*:2])CC1,C[*:3],EXAMPLE 15,"2,4-diCl-5-OMe",CCCN1CCN(CCC[*:2])CC1,methyl
+MK00331,CCN1CCC(COc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 8,"2,4-diCl-5-OMe","n=1, X=CH, R2=Et",methyl
+MK00332,CCN1CCN(CCCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,C[*:3],EXAMPLE 2,"2,4-diCl-5-OMe","n=3, X=N, R2=Et",methyl
+MK00333,CCN1CCN(CCOc2cc3ncc(C#N)c(Nc4cc(OC)c(Cl)cc4Cl)c3cc2OC)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CC[*:2])CC1,C[*:3],EXAMPLE 4,"2,4-diCl-5-OMe","n=2, X=N, R2=Et",methyl
+MK00334,CCOc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,CCOc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 22,"2,4-diCl-5-OEt","n=1, X=CH, R2=Me",methyl
+MK00335,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,CC[*:3],EXAMPLE 10,"2,4-diCl-5-OMe","n=1, X=CH, R2=Me",ethyl
+MK00336,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCC1CCN(C)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,CC[*:3],EXAMPLE 14,"2,4-diCl-5-OMe","n=2, X=CH, R2=Me",ethyl
+MK00337,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCC1CCN(C)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,CC[*:3],EXAMPLE 12,"2,4-diCl-5-OMe","n=3, X=CH, R2=Me",ethyl
+MK00338,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(C)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,CC[*:3],EXAMPLE 9,"2,4-diCl-5-OMe","n=3, X=N, R2=Me",ethyl
+MK00339,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCCN1CCN(CC)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CCN1CCN(CCC[*:2])CC1,CC[*:3],EXAMPLE 11,"2,4-diCl-5-OMe","n=3, X=N, R2=Et",ethyl
+MK00340,CCOc1cc2c(Nc3cc(OC)c(Cl)cc3Cl)c(C#N)cnc2cc1OCCN1CCN(C)CC1,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,CC[*:3],EXAMPLE 13,"2,4-diCl-5-OMe","n=2, X=N, R2=Me",ethyl
+MK00341,COc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC)cc23)c(C)cc1C,3,COc1cc([*:1])c(C)cc1C,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 21,"2,4-diMe-5-OMe","n=1, X=CH, R2=Me",methyl
+MK00342,COc1cc(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 5,"2,4-diCl-5-OMe","n=1, X=CH, R2=Me",methyl
+MK00343,COc1cc(Nc2c(C#N)cnc3cc(OCCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CC[*:2])CC1,C[*:3],EXAMPLE 6,"2,4-diCl-5-OMe","n=2, X=CH, R2=Me",methyl
+MK00344,COc1cc(Nc2c(C#N)cnc3cc(OCCCC4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCC(CCC[*:2])CC1,C[*:3],EXAMPLE 7,"2,4-diCl-5-OMe","n=3, X=CH, R2=Me",methyl
+MK00345,COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CCC[*:2])CC1,C[*:3],EXAMPLE 1,"2,4-diCl-5-OMe","n=3, X=N, R2=Me",methyl
+MK00346,COc1cc(Nc2c(C#N)cnc3cc(OCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,3,COc1cc([*:1])c(Cl)cc1Cl,CN1CCN(CC[*:2])CC1,C[*:3],EXAMPLE 3,"2,4-diCl-5-OMe","n=2, X=N, R2=Me",methyl
+MK00347,COc1cc2c(Nc3cc(OC)c(OC)c(OC)c3)c(C#N)cnc2cc1OCC1CCN(C)CC1,3,COc1cc([*:1])cc(OC)c1OC,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 17,"3,4,5-triOMe","n=1, X=CH, R2=Me",methyl
+MK00348,COc1cc2c(Nc3ccc(C)cc3C)c(C#N)cnc2cc1OCC1CCN(C)CC1,3,Cc1ccc([*:1])c(C)c1,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 20,"2,4-diMe","n=1, X=CH, R2=Me",methyl
+MK00349,COc1cc2c(Nc3ccc(Cl)cc3Cl)c(C#N)cnc2cc1OCC1CCN(C)CC1,3,Clc1ccc([*:1])c(Cl)c1,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 16,"2,4-diCl","n=1, X=CH, R2=Me",methyl
+MK00350,COc1ccc(C)c(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC)cc23)c1,3,COc1ccc(C)c([*:1])c1,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 19,2-Me-5-OMe,"n=1, X=CH, R2=Me",methyl
+MK00351,COc1ccc(Cl)c(Nc2c(C#N)cnc3cc(OCC4CCN(C)CC4)c(OC)cc23)c1,3,COc1ccc(Cl)c([*:1])c1,CN1CCC(C[*:2])CC1,C[*:3],EXAMPLE 18,2-Cl-5-OMe,"n=1, X=CH, R2=Me",methyl

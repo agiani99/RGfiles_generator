@@ -1,0 +1,9 @@
+﻿patent_id,variable,source,raw_definition,references,source_line,is_nested_definition,reviewer_status
+US7417148B2,n,general,n is an integer from 1-3;,,11,False,needs_review
+US7417148B2,X,general,"X is N, CH, provided that when X is N, n is 2 or 3;",,12,False,needs_review
+US7417148B2,R1,general,"R1 is 2,4-diCl, 5-OMe; 2,4-diCl; 3,4,5-tri-OMe; 2-Cl, 5-OMe; 2-Me, 5-OMe; 2,4-di-Me; 2,4-diMe-5-OMe, 2,4-diCl, 5-OEt;",,14,False,needs_review
+US7417148B2,R2,general,"R2 is alkyl of 1 to 2 carbon atoms, and pharmaceutically acceptable salts thereof.",,15,False,needs_review
+US7417148B2,n,general,n is an integer from 1-3;,,46,False,needs_review
+US7417148B2,X,general,"X is N, CH, provided that when X is N, n is 2 or 3;",,47,False,needs_review
+US7417148B2,R1,general,"R1 is 2,4-diCl, 5-OMe; 2,4-diCl; 3,4,5-tri-OMe; 2-Cl, 5-OMe; 2-Me, 5-OMe; 2,4-di-Me; 2,4-diMe-5-OMe, 2,4-diCl, 5-OEt;",,49,False,needs_review
+US7417148B2,R2,general,"R2 is alkyl of 1 to 2 carbon atoms, and pharmaceutically acceptable salts thereof.",,50,False,needs_review
