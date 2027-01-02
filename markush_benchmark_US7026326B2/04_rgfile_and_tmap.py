@@ -49,6 +49,7 @@ _sp = importlib.util.spec_from_file_location("markush_spec", _spec_path)
 SPEC = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(SPEC)
 CORE_SMARTS, TEMPLATE, POSITIONS = SPEC.CORE_SMARTS, SPEC.TEMPLATE, SPEC.POSITIONS
 V2, V1_EXTRA, LAYER_NAMES = SPEC.V2, SPEC.V1_EXTRA, SPEC.LAYER_NAMES
+NEST_EXAMPLES = getattr(SPEC, "NEST_EXAMPLES_IN_LEVEL2", True)  # False: level-2 vocabulary is the claim vocabulary only
 variant_from_core = getattr(SPEC, "variant_from_core", lambda core_smiles: {})
 POS = tuple(POSITIONS)
 RDLogger.DisableLog("rdApp.*")
@@ -107,7 +108,8 @@ def main():
     v1 = lvl_vocab(V1_EXTRA)
     for pos in v2:                       # level 2 contains level 3: add example groups missing from the claim vocabulary
         for s in vocab3[pos]:
-            v2[pos].setdefault(s, (s, None))
+            if NEST_EXAMPLES:
+                v2[pos].setdefault(s, (s, None))
             v1[pos].setdefault(s, (s, None))
 
     def frag_of(pos, s, table):

@@ -42,7 +42,9 @@ for _, c in claims.iterrows():
 pd.DataFrame(rows).to_csv(OUT / "list2_claim_markush.csv", index=False, encoding="utf-8-sig")
 
 # ---- List 3
-names = examples["compound_name"].str.replace("′", "'").str.replace("″", "''").str.rstrip(".")  # primes -> OPSIN ticks
+# drop trailing characterisation text ("... quinolinecarbonitrile mp 148-151° C.") and stray spaces around hyphens
+clean = examples["compound_name"].str.replace(r"\s+(mp|m\.p\.|MS)\b.*$", "", regex=True).str.replace(r"\s+-", "-", regex=True)
+names = clean.str.replace("′", "'").str.replace("″", "''").str.rstrip(".")  # primes -> OPSIN ticks
 # Fix typos in the patent names that OPSIN rejects (unbalanced bracket; "hydropyridin-2-one" = pyridin-2(1H)-one).
 names = names.str.replace("2-(R)-isopropylamino-methyl)", "2-((R)-isopropylamino-methyl)", regex=False) \
              .str.replace("2-(S)-isopropylamino-methyl)", "2-((S)-isopropylamino-methyl)", regex=False) \
